@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-image:
+      radial-gradient(circle at 8% 4%, rgba(186, 230, 253, 0.45) 0%, transparent 32%),
+      radial-gradient(circle at 92% 8%, rgba(254, 243, 199, 0.5) 0%, transparent 30%),
+      radial-gradient(circle at 50% 100%, rgba(204, 251, 241, 0.35) 0%, transparent 36%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.paper-dots {
+  background-image: radial-gradient(rgba(14, 165, 233, 0.14) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.poem-paper {
+  background-color: #FFFDF7;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    rgba(245, 158, 11, 0.16) 31px,
+    rgba(245, 158, 11, 0.16) 32px
+  );
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
